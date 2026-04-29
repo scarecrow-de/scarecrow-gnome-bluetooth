@@ -1,5 +1,5 @@
 project(
-  'gnome-bluetooth', 'c',
+  'scarecrow-bluetooth', 'c',
   version: '3.34.5',
   license: 'GPL2+',
   default_options: 'buildtype=debugoptimized',
@@ -15,7 +15,7 @@ gnomebt_micro_version = version_array[2].to_int()
 gnomebt_api_version = '1.0'
 gnomebt_api_name = '@0@-@1@'.format(meson.project_name(), gnomebt_api_version)
 
-gnomebt_gir_ns = 'GnomeBluetooth'
+gnomebt_gir_ns = 'ScarecrowBluetooth'
 
 gnomebt_gettext_package = meson.project_name() + '2'
 
