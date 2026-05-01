@@ -134,7 +134,7 @@ class OopTests(dbusmock.DBusTestCase):
         self.assertEqual(devices.get_value(treeiter, GnomeBluetoothPriv.Column.ICON), 'phone')
 
     def test_agent(self):
-        agent = GnomeBluetoothPriv.Agent.new ('/org/gnome/bluetooth/integration_test')
+        agent = GnomeBluetoothPriv.Agent.new ('/io/github/scarecrow-de/bluetooth/integration_test')
         self.assertIsNotNone(agent)
         # Process D-Bus daemon appearing and agent being registered
         self.wait_for_mainloop()

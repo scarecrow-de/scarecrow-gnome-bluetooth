@@ -301,7 +301,7 @@ bluetooth_settings_row_class_init (BluetoothSettingsRowClass *klass)
 							    G_MININT64, G_MAXINT64, 0, G_PARAM_READABLE));
 
 	/* Bind class to template */
-	gtk_widget_class_set_template_from_resource (widget_class, "/org/gnome/bluetooth/bluetooth-settings-row.ui");
+	gtk_widget_class_set_template_from_resource (widget_class, "/io/github/scarecrow-de/bluetooth/bluetooth-settings-row.ui");
 	gtk_widget_class_bind_template_child_private (widget_class, BluetoothSettingsRow, label);
 	gtk_widget_class_bind_template_child_private (widget_class, BluetoothSettingsRow, spinner);
 	gtk_widget_class_bind_template_child_private (widget_class, BluetoothSettingsRow, status);

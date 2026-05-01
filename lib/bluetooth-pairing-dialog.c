@@ -260,7 +260,7 @@ bluetooth_pairing_dialog_init (BluetoothPairingDialog *self)
 	gtk_window_set_resizable (GTK_WINDOW (self), FALSE);
 
 	provider = gtk_css_provider_new ();
-	gtk_css_provider_load_from_resource (provider, "/org/gnome/bluetooth/bluetooth-settings.css");
+	gtk_css_provider_load_from_resource (provider, "/io/github/scarecrow-de/bluetooth/bluetooth-settings.css");
 	gtk_style_context_add_provider_for_screen (gdk_screen_get_default (),
 						   GTK_STYLE_PROVIDER (provider),
 						   GTK_STYLE_PROVIDER_PRIORITY_USER);
@@ -341,7 +341,7 @@ bluetooth_pairing_dialog_class_init (BluetoothPairingDialogClass *klass)
 	object_class->finalize = bluetooth_pairing_dialog_finalize;
 
 	/* Bind class to template */
-	gtk_widget_class_set_template_from_resource (widget_class, "/org/gnome/bluetooth/bluetooth-pairing-dialog.ui");
+	gtk_widget_class_set_template_from_resource (widget_class, "/io/github/scarecrow-de/bluetooth/bluetooth-pairing-dialog.ui");
 	gtk_widget_class_bind_template_child_private (widget_class, BluetoothPairingDialog, help_label);
 	gtk_widget_class_bind_template_child_private (widget_class, BluetoothPairingDialog, pin_notebook);
 	gtk_widget_class_bind_template_child_private (widget_class, BluetoothPairingDialog, entry_pin);

@@ -40,7 +40,7 @@
 #define MANAGER_IFACE	"org.bluez.obex.AgentManager1"
 #define MANAGER_PATH	"/org/bluez/obex"
 
-#define AGENT_PATH	"/org/gnome/share/agent"
+#define AGENT_PATH	"/io/github/scarecrow-de/share/agent"
 #define AGENT_IFACE	"org.bluez.obex.Agent1"
 
 #define TRANSFER_IFACE	"org.bluez.obex.Transfer1"
