@@ -108,10 +108,10 @@ static guint signals[LAST_SIGNAL] = { 0 };
 #define BLUEZ_SERVICE	"org.bluez"
 #define ADAPTER_IFACE	"org.bluez.Adapter1"
 
-#define AGENT_PATH "/org/gnome/bluetooth/settings"
+#define AGENT_PATH "/io/github/scarecrow-de/bluetooth/settings"
 
 #define GNOME_SESSION_DBUS_NAME      "org.gnome.SessionManager"
-#define GNOME_SESSION_DBUS_OBJECT    "/org/gnome/SessionManager"
+#define GNOME_SESSION_DBUS_OBJECT    "/io/github/scarecrow-de/SessionManager"
 #define GNOME_SESSION_DBUS_INTERFACE "org.gnome.SessionManager"
 
 #define FILLER_PAGE                  "filler-page"
@@ -1906,7 +1906,7 @@ setup_obex (BluetoothSettingsWidget *self)
 							     NULL,
 							     &error);
 
-	if (priv->session_proxy == NULL) {
+	if (priv->session_proxy == NULL && error != NULL) {
 		g_warning ("Failed to get session proxy: %s", error->message);
 		return;
 	}
@@ -1937,7 +1937,7 @@ bluetooth_settings_widget_init (BluetoothSettingsWidget *self)
 	priv->builder = gtk_builder_new ();
 	gtk_builder_set_translation_domain (priv->builder, GETTEXT_PACKAGE);
 	gtk_builder_add_from_resource (priv->builder,
-                                       "/org/gnome/bluetooth/settings.ui",
+                                       "/io/github/scarecrow-de/bluetooth/settings.ui",
                                        &error);
 	if (error != NULL) {
 		g_warning ("Could not load ui: %s", error->message);

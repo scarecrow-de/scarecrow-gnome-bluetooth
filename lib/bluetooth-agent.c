@@ -503,7 +503,7 @@ gboolean bluetooth_agent_register(BluetoothAgent *agent)
 							   NULL,
 							   &error);
 	if (agent->reg_id == 0) {
-		g_warning ("Failed to register object: %s", error->message);
+		if(error != NULL) g_warning ("Failed to register object: %s", error->message);
 		return FALSE;
 	}
 
