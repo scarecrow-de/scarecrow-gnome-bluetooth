@@ -87,7 +87,7 @@ cflags = [
 symbol_map = meson.current_source_dir() / (meson.project_name() + '.map')
 ldflags = cc.get_supported_link_arguments('-Wl,--version-script,' + symbol_map)
 
-libgnome_bluetooth = shared_library(
+libscarecrow_bluetooth = shared_library(
   meson.project_name(),
   sources: sources + built_sources,
   version: libversion,
@@ -99,14 +99,14 @@ libgnome_bluetooth = shared_library(
   install: true,
 )
 
-libgnome_bluetooth_dep = declare_dependency(
-  link_with: libgnome_bluetooth,
+libscarecrow_bluetooth_dep = declare_dependency(
+  link_with: libscarecrow_bluetooth,
   include_directories: lib_inc,
   dependencies: deps,
 )
 
 pkg.generate(
-  libraries: libgnome_bluetooth,
+  libraries: libscarecrow_bluetooth,
   version: gnomebt_version,
   name: gnomebt_api_name,
   description: 'Widgets for Bluetooth device selection',
@@ -126,7 +126,7 @@ if enable_gir
   ]
 
   gnome.generate_gir(
-    libgnome_bluetooth,
+    libscarecrow_bluetooth,
     sources: gir_sources,
     nsversion: gnomebt_api_version,
     namespace: gnomebt_gir_ns,
@@ -138,7 +138,7 @@ if enable_gir
   )
 
   gnomebt_priv_gir = gnome.generate_gir(
-    libgnome_bluetooth,
+    libscarecrow_bluetooth,
     sources: gir_sources + [
       'bluetooth-client-private.h',
       'bluetooth-agent.h',
@@ -170,7 +170,7 @@ foreach name: test_names
     include_directories: top_inc,
     dependencies: deps + private_deps,
     c_args: cflags,
-    link_with: libgnome_bluetooth,
+    link_with: libscarecrow_bluetooth,
   )
 endforeach
 

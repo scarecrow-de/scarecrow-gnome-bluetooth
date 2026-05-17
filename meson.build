@@ -113,7 +113,7 @@ if get_option('sendto')
 endif
 
 if enable_gtk_doc
-  subdir('docs/reference/libgnome-bluetooth')
+  subdir('docs/reference/libscarecrow-bluetooth')
 endif
 
 subdir('po')

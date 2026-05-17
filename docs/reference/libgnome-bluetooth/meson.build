@@ -23,7 +23,7 @@ gnome.gtkdoc(
   meson.project_name(),
   main_sgml: meson.project_name() + '-docs.sgml',
   src_dir: lib_inc,
-  dependencies: libgnome_bluetooth_dep,
+  dependencies: libscarecrow_bluetooth_dep,
   ignore_headers: private_headers,
   gobject_typesfile: meson.project_name() + '.types',
   content_files: version_xml,

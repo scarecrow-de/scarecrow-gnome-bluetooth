@@ -103,7 +103,7 @@
 
 	* configure.in: Up the version, for our testing, require a newer GTK+
 	for the tray icon
-	* gnome-bluetooth.pc.in: require libgnomeui-2.0, it's really needed
+	* gnome-bluetooth.pc.in: require libscarecrowui-2.0, it's really needed
 	* obex/gnome-obex-server.c: (put_callback): use g_file_set_contents()
 	instead of our crappy function, remove a whole load of unneeded included
 	headers
@@ -637,7 +637,7 @@
 	* Pass make distcheck.
 	* NEWS: update prior to release
 	* README: bring up to date
-	* COPYING.gnomebt: LGPL license to apply to libgnomebt
+	* COPYING.gnomebt: LGPL license to apply to libscarecrowbt
 	* src/*.{gob,c,h}: add license headers.
 	* obex/*.c: add license headers.
 	* python/*.py: add license headers.
@@ -923,7 +923,7 @@
 
 	* Release 0.4.
 
-	* src/gnomebt-icons.c: add some handy icon routines to libgnomebt
+	* src/gnomebt-icons.c: add some handy icon routines to libscarecrowbt
 	to dole out icons to those who ask
 
 	* obex/servonly.c: register with SDP. Add "Quit" menu item.
@@ -934,7 +934,7 @@
 
 2003-04-05  Edd Dumbill  <edd@usefulinc.com>
 
-	* Added libgnomebt, which will store useful reusable routines for
+	* Added libscarecrowbt, which will store useful reusable routines for
 	GNOME applications running bluetooth -- UI components, for instance.
 
 	* Added bare bones OBEX server implementation.

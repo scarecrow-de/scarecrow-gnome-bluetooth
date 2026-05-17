@@ -4,7 +4,7 @@ executable(
   name,
   'main.c',
   include_directories: top_inc,
-  dependencies: libgnome_bluetooth_dep,
+  dependencies: libscarecrow_bluetooth_dep,
   install: true,
 )
 
